@@ -1,0 +1,10 @@
+-- This text file is for Freenimate Updater to find the installer files. --
+
+-- Types:
+-- major = GAME CHANGING RELEASE!
+-- meh = a little bit of stuff added
+-- bug = bug fixed
+
+## PublicBeta
+## type: major
+https://github.com/Freenimate/Freenimate/releases/download/PublicBeta/FreenimateInstaller.exe
