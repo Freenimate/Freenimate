@@ -5,6 +5,7 @@
 -- meh = a little bit of stuff added
 -- bug = bug fixed
 
-## PublicBeta
+## name: PublicBeta
+## ver: 1.00
 ## type: major
-https://github.com/Freenimate/Freenimate/releases/download/PublicBeta/FreenimateInstaller.exe
+## installer link: https://github.com/Freenimate/Freenimate/releases/download/PublicBeta/FreenimateInstaller.exe
